@@ -6,6 +6,13 @@ collaborative review practices in a realistic workflow.
 
 Your team must have exactly 3 or 4 members.
 
+## AI Coding Tools
+
+Using coding AI agents or assistants is allowed. Your team is still responsible
+for every change that is committed or submitted. Review all generated code,
+remove temporary notes or review markers, make sure you understand the changes,
+and test the project before opening pull requests.
+
 ## What You Need To Do
 
 1. Fork this repository with all branches.
@@ -72,4 +79,5 @@ the useful dashboard content from both versions before committing the resolution
 - [ ] Conflict challenge is integrated into `main`.
 - [ ] Team feature was created in a separate branch.
 - [ ] Team feature was reviewed by a teammate with an inline file comment.
+- [ ] Any AI-assisted code was reviewed, cleaned up, and tested by the team.
 - [ ] Final pull request uses the provided template.
