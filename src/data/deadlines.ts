@@ -7,10 +7,10 @@ export type DeadlineCard = {
 
 export const deadlineCards: DeadlineCard[] = [
   {
-    id: 'orientation',
-    label: 'Fork readiness checkpoint',
-    due: 'Friday 18:00',
-    action: 'Confirm your fork, remotes, and challenge branches are available.',
+    id: 'repo-setup-checkpoint',
+    label: 'Repo setup checkpoint',
+    due: 'Friday 20:00',
+    action: 'Verify forks, remotes, and all challenge branches before feature work.',
   },
   {
     id: 'review',
