@@ -23,8 +23,8 @@ project before opening pull requests.
 
 ## What You Need To Do
 
-1. Fork this repository with all branches.
-2. Clone your fork and confirm these branches exist in your fork:
+1. Clone the private team repository assigned to your team by the organizers.
+2. Confirm these branches exist in your assigned repository:
    - `main`
    - `challenge/rebase-insights`
    - `challenge/conflict-deadlines`
@@ -36,12 +36,13 @@ project before opening pull requests.
    the conflict so that the dashboard keeps the useful changes from both sides.
 6. Create a new branch named `feature/<your-feature-name>` from your updated
    `main` branch and add one small dashboard improvement of your own.
-7. Open a pull request from your feature branch to your fork's `main` branch.
+7. Open a pull request from your feature branch to your repository's `main`
+   branch.
 8. Ask at least one teammate to review that pull request. The review must include
    at least one inline comment on a changed file.
-9. Merge your feature pull request into your fork's `main` branch.
-10. Open one final pull request from your fork's `main` branch to the upstream
-    repository's `main` branch. Use the pull request template.
+9. Merge your feature pull request into your repository's `main` branch.
+10. Complete [SUBMISSION.md](SUBMISSION.md) on `main` and notify organizers that
+    your team repository is ready for validation.
 
 ## Local Development
 
@@ -50,7 +51,7 @@ npm install
 npm run dev
 ```
 
-Run the production build before submitting your final pull request:
+Run the production build before completing your submission:
 
 ```bash
 npm run build
@@ -58,11 +59,10 @@ npm run build
 
 ## Helpful Git Commands
 
-Add the upstream remote after cloning your fork:
+After cloning your assigned repository, fetch all branches:
 
 ```bash
-git remote add upstream <UPSTREAM_REPOSITORY_URL>
-git fetch upstream
+git fetch --all
 git branch -a
 ```
 
@@ -81,11 +81,11 @@ the useful dashboard content from both versions before committing the resolution
 ## Submission Checklist
 
 - [ ] Team has 3 or 4 members.
-- [ ] Fork includes all challenge branches.
+- [ ] Assigned repository includes all challenge branches.
 - [ ] GitHub Pages workflow is fixed.
 - [ ] Rebase challenge is integrated into `main`.
 - [ ] Conflict challenge is integrated into `main`.
 - [ ] Team feature was created in a separate branch.
 - [ ] Team feature was reviewed by a teammate with an inline file comment.
 - [ ] Any AI-assisted code was reviewed, cleaned up, and tested by the team.
-- [ ] Final pull request uses the provided template.
+- [ ] `SUBMISSION.md` is completed on `main`.
