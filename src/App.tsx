@@ -11,6 +11,8 @@ import {
 } from 'lucide-react';
 import { CourseCard } from './components/CourseCard';
 import { DeadlineBoard } from './components/DeadlineBoard';
+import { FocusQueue } from './components/FocusQueue';
+import { LearningVelocity } from './components/LearningVelocity';
 import { StatCard } from './components/StatCard';
 import { courses } from './data/courses';
 import { deadlineCards } from './data/deadlines';
@@ -20,6 +22,7 @@ import { getAverageProgress } from './utils/metrics';
 export function App() {
   const averageProgress = getAverageProgress(courses);
 
+  // AI-REVIEW-MARKER
   return (
     <main className="shell">
       <aside className="sidebar" aria-label="Primary">
@@ -95,6 +98,10 @@ export function App() {
             <StatCard key={stat.label} stat={stat} />
           ))}
         </section>
+
+        <LearningVelocity courses={courses} />
+
+        <FocusQueue courses={courses} />
 
         <section className="contentGrid">
           <div className="panel" id="courses">
