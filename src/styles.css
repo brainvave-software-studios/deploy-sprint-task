@@ -306,6 +306,49 @@ h3 {
   font-weight: 800;
 }
 
+.focusQueue {
+  display: grid;
+  gap: 14px;
+  padding: 20px;
+  border: 1px solid #ded7ca;
+  border-left: 5px solid #c79922;
+  border-radius: 8px;
+  background: #fffaf2;
+}
+
+.focusQueueHeader,
+.focusQueueMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.focusQueueHeader svg {
+  flex: 0 0 auto;
+  color: #c79922;
+}
+
+.focusQueue p {
+  max-width: 760px;
+  margin-bottom: 0;
+  color: #526057;
+  line-height: 1.55;
+}
+
+.focusQueueMeta {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+
+.focusQueueMeta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #526057;
+  font-weight: 800;
+}
+
 .contentGrid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 380px;
