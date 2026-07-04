@@ -1,5 +1,13 @@
 # Deploy Sprint LMS Dashboard
 
+<p align="center">
+  <img src="https://deploysprint.knurdz.org/logo/deploy-sprint-wordmark.svg?v=17" alt="Deploy Sprint" width="420" />
+</p>
+
+<p align="center">
+  <img src="https://deploysprint.knurdz.org/_next/image?url=%2Flogo%2Forganizers-light-3.png%3Fv%3D17&w=1080&q=75" alt="Organizers" width="520" />
+</p>
+
 Welcome to the Deploy Sprint Virtual Qualifier. Your team will work with this
 LMS dashboard template to show that you can use Git, GitHub, GitHub Actions, and
 collaborative review practices in a realistic workflow.
