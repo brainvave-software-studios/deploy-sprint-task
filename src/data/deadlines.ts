@@ -13,6 +13,13 @@ export const deadlineCards: DeadlineCard[] = [
     action: 'Verify forks, remotes, and all challenge branches before feature work.',
   },
   {
+    id: 'merge-conflict-lab',
+    label: 'Merge conflict lab',
+    due: 'Saturday 10:00',
+    action: 'Resolve the deadline clash while preserving both dashboard changes.',
+  },
+  // AI-REVIEW-MARKER
+  {
     id: 'review',
     label: 'Review rotation',
     due: 'Saturday 12:00',

@@ -21,6 +21,7 @@ import { getAverageProgress } from './utils/metrics';
 export function App() {
   const averageProgress = getAverageProgress(courses);
 
+  // AI-REVIEW-MARKER
   return (
     <main className="shell">
       <aside className="sidebar" aria-label="Primary">
