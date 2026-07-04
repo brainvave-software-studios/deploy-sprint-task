@@ -18,8 +18,8 @@ Your team must have exactly 3 or 4 members.
 
 Using coding AI agents or assistants is allowed. Your team is still responsible
 for every change that is committed or submitted. Review all generated code,
-remove temporary notes or review markers, make sure you understand the changes,
-and test the project before opening pull requests.
+clean up generated changes, make sure you understand the changes, and test the
+project before opening pull requests.
 
 ## What You Need To Do
 
