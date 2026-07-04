@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { CourseCard } from './components/CourseCard';
 import { DeadlineBoard } from './components/DeadlineBoard';
+import { FocusQueue } from './components/FocusQueue';
 import { LearningVelocity } from './components/LearningVelocity';
 import { StatCard } from './components/StatCard';
 import { courses } from './data/courses';
@@ -99,6 +100,8 @@ export function App() {
         </section>
 
         <LearningVelocity courses={courses} />
+
+        <FocusQueue courses={courses} />
 
         <section className="contentGrid">
           <div className="panel" id="courses">
